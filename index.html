@@ -4,17 +4,19 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Rui (Yanson) Cai — Personal Webpage</title>
+    <title>Rui (Yanson) Cai</title>
     <meta name="description"
-        content="Rui (Yanson) Cai — PhD @ UC Davis. Research on the interplay between models and data: model selection at scale, data-centric post-training, and multimodal robustness." />
+        content="Rui (Yanson) Cai — Ph.D. student at UC Davis. Understanding how information and interactions shape intelligence: Capability Attribution, Capability Generalization, and Capability Evolution." />
     <meta name="author" content="Rui (Yanson) Cai" />
+
     <!-- Open Graph / Twitter -->
-    <meta property="og:title" content="Rui (Yanson) Cai — Research & Engineering" />
-    <meta property="og:description" content="PhD @ UC Davis. Model–Data Interplay · Model Selection · Data-Centric Post-training · Multimodal Robustness." />
+    <meta property="og:title" content="Rui (Yanson) Cai" />
+    <meta property="og:description"
+        content="Ph.D. student at UC Davis. Understanding how information and interactions shape intelligence." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://luisrui.github.io/" />
-    <meta property="og:image" content="https://luisrui.github.io/assets/cover.png" />
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:image" content="https://luisrui.github.io/assets/profile3.jpg" />
+    <meta name="twitter:card" content="summary" />
 
     <!-- SEO: person schema -->
     <script type="application/ld+json">
@@ -25,153 +27,287 @@
             "url": "https://luisrui.github.io/",
             "affiliation": {
                 "@type": "CollegeOrUniversity",
-                "name": "UC Davis"
+                "name": "University of California, Davis"
             },
-            "sameAs": ["https://scholar.google.com/", "https://github.com/luisrui", "https://www.linkedin.com/"]
+            "sameAs": [
+                "https://github.com/luisrui",
+                "https://x.com/cairui_ucdavis",
+                "https://www.linkedin.com/in/rui-cai-3528a8254/"
+            ]
         }
     </script>
 
-    <!-- 可选：与示例接近的几何字体 -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Fonts: Newsreader + IBM Plex Sans + IBM Plex Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400..500&display=swap"
+        rel="stylesheet" />
 
-    <link rel="stylesheet" href="/assets/site.css">
+    <link rel="stylesheet" href="assets/site.css" />
+
+    <!-- Apply saved theme before first paint -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem("theme");
+                if (saved === "dark") {
+                    document.documentElement.classList.add("dark");
+                    document.documentElement.style.colorScheme = "dark";
+                }
+            } catch (e) {}
+        })();
+    </script>
 </head>
 
 <body>
-    <!-- 顶部蓝色条 + 淡黄名字 -->
-    <header>
-        <nav class="nav" aria-label="primary">
-            <a class="brand" href="#home">Rui (Yanson) Cai</a>
-            <span class="spacer"></span>
-            <a href="#news">News</a>
-            <a href="#pubs">Publications</a>
-            <a href="#experiences">Experiences</a>
-            <a href="#talks">Talks</a>
-            <a href="#contact">Contact</a>
-        </nav>
+    <!-- Top Full-Width Banner -->
+    <header class="hero-banner" aria-label="Site banner">
+        <div class="hero-banner-inner">
+            <p class="hero-banner-title">You Found Rui</p>
+        </div>
     </header>
 
-    <main id="home" class="wrap">
-        <!-- 左图右文简介（与示例一致） -->
-        <section class="hero">
-            <img src="assets/profile.jpg" alt="Portrait of Rui (Yanson) Cai" />
-
-            <div class="bio">
-                <div class="bar"></div>
-
-                <div class="bio-body">
-                    <p>
-                        I'm a third-year Ph.D. student in Computer and Information Science at the University of
-                        California, Davis.
-                        The pronunciation of my name is “Ray Tsai” (you can also call me Yanson, 言燊).
-                    </p>
-
-                    <p>
-                        My research studies the <b>interplay between models and data</b> — understanding which model
-                        fits which data, what data makes a model better, and how data shapes model behavior.
-                        Concretely, I work on (1) <b>model selection at scale</b>, predicting how thousands of pretrained
-                        models will perform on a new task without running them; (2) <b>data-centric post-training</b>,
-                        e.g., which sources of preference data and supervision best improve LLMs across scales; and
-                        (3) <b>robustness of multimodal models</b>, diagnosing how irrelevant or conflicting inputs
-                        interfere with model reasoning.
-                    </p>
-
-                    <p>
-                        I am an enthusiastic fan of Synthetic Ascension<sup id="ref1"><a href="#fn1">1</a></sup>.
-                    </p>
-
-                    <p>
-                        Email : [first name][last name] [at] [my phd school] [dot] edu
-                    </p>
+    <div class="page-shell">
+        <!-- Left Sidebar: Avatar, Identity, Email, Navigation, External Links -->
+        <aside class="sidebar" aria-label="Profile and navigation">
+            <div class="sidebar-inner">
+                <div class="avatar-wrap">
+                    <img src="assets/profile3.jpg" alt="Portrait of Rui (Yanson) Cai" width="156" height="210" />
                 </div>
 
-                <div class="bar"></div>
+                <div class="identity">
+                    <h1>Rui (Yanson) Cai</h1>
+                    <p class="role">Ph.D. Student, UC Davis</p>
+                    <a class="email" href="mailto:ruicai@ucdavis.edu">ruicai at ucdavis dot edu</a>
+                </div>
+
+                <nav class="side-nav" aria-label="Primary">
+                    <a href="#home" data-route="home" class="active" aria-current="page">Home</a>
+                    <a href="#publications" data-route="publications">Publications</a>
+                    <a href="#experiences" data-route="experiences">Experiences</a>
+                    <a href="#talks" data-route="talks">Talks</a>
+                    <a href="#news" data-route="news">News</a>
+                </nav>
+
+                <div class="side-links" aria-label="External links">
+                    <a href="https://github.com/luisrui" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://x.com/cairui_ucdavis" target="_blank" rel="noopener">X / Twitter</a>
+                    <a href="https://www.linkedin.com/in/rui-cai-3528a8254/" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme">
+                    Dark mode
+                </button>
             </div>
-        </section>
+        </aside>
 
-        <section id="news" data-include="/sections/news.html"></section>
-        <section id="pubs" class="fullbleed pubs-full" data-include="/sections/publications.html"></section>
-        <section id="experiences" data-include="/sections/experiences.html"></section>
-        <section id="talks" data-include="/sections/talks.html"></section>
+        <!-- Right Main Content Area -->
+        <main class="main-content">
+            <div class="view-container">
+                <!-- HOME VIEW -->
+                <div id="view-home" class="view-panel active" data-panel="home">
+                    <div class="content-stack">
+                        <!-- Personal Introduction -->
+                        <section aria-label="Introduction">
+                            <h2 class="lead-title">Understanding how information and interactions shape intelligence.</h2>
+                            <div class="bio-text">
+                                <p>
+                                    I am a third-year Ph.D. student in Computer and Information Science at the
+                                    University of California, Davis, co-advised by
+                                    <a href="https://sites.google.com/view/zhezhao" target="_blank" rel="noopener">Prof.
+                                        Zhe Zhao</a>
+                                    and
+                                    <a href="https://muhaochen.github.io/" target="_blank" rel="noopener">Prof. Muhao
+                                        Chen</a>.
+                                    My name is pronounced &ldquo;Ray Tsai&rdquo; (you can also call me Yanson, 言燊).
+                                </p>
+                                <p>
+                                    My research explores how intelligent systems acquire, utilize, and improve their
+                                    capabilities. I am particularly interested in understanding the interactions
+                                    between models, information, and learning signals, and using mechanistic insights
+                                    to develop principled algorithms for scalable, robust, and adaptive AI systems.
+                                    Previously, I interned with <b>LinkedIn CoreAI</b>.
+                                </p>
+                                <p>
+                                    I am also an enthusiastic fan of Synthetic Ascension<sup>1</sup>.
+                                </p>
+                            </div>
+                            <p class="footnote">
+                                <sup>1</sup> Synthetic Ascension represents the technological evolution path where
+                                organic consciousness is transferred to advanced mechanical bodies, transcending
+                                biological limitations and opening new frontiers of existence and exploration.
+                            </p>
+                        </section>
 
-        <!-- CONTACT -->
-        <section id="contact">
-            <h2>Contact</h2>
-            <div class="card">
-                <p>X: <a href="https://x.com/cairui_ucdavis">@cairui_ucdavis</a> · GitHub: <a
-                        href="https://github.com/luisrui">@luisrui</a> · LinkedIn: <a
-                        href="https://www.linkedin.com/in/rui-cai-3528a8254/">profile</a></p>
+                        <!-- Research Interests -->
+                        <section aria-label="Research Interests">
+                            <div class="section-header">
+                                <h3 class="section-heading">Research Interests</h3>
+                                <a href="#publications" data-route="publications" class="meta">Publications &rarr;</a>
+                            </div>
+                            <p class="focus-lead">
+                                Where do capabilities come from, how do they transfer, and how do they evolve?
+                            </p>
+                            <div class="focus-list">
+                                <div class="focus-item">
+                                    <h4>Capability Attribution</h4>
+                                    <p>
+                                        Understanding where model capabilities and performance gains come from, and
+                                        identifying the mechanisms through which different information sources and
+                                        learning signals influence model behavior.
+                                    </p>
+                                </div>
+                                <div class="focus-item">
+                                    <h4>Capability Generalization</h4>
+                                    <p>
+                                        Studying how capabilities and knowledge transfer across models, tasks, and
+                                        environments, and identifying the conditions under which such transfer succeeds
+                                        or fails.
+                                    </p>
+                                </div>
+                                <div class="focus-item">
+                                    <h4>Capability Evolution</h4>
+                                    <p>
+                                        Exploring how intelligent systems acquire useful experience, retain existing
+                                        knowledge, and continuously improve through interaction and adaptive learning.
+                                    </p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Latest News (populated from sections/news.html) -->
+                        <section aria-label="Latest News">
+                            <div class="section-header">
+                                <h3 class="section-heading">Latest News</h3>
+                                <a href="#news" data-route="news" class="meta">View all &rarr;</a>
+                            </div>
+                            <ul class="news-list" id="home-latest-news"></ul>
+                        </section>
+                    </div>
+                </div>
+
+                <!-- PUBLICATIONS VIEW -->
+                <div id="view-publications" class="view-panel" data-panel="publications"
+                    data-include="sections/publications.html"></div>
+
+                <!-- EXPERIENCES VIEW -->
+                <div id="view-experiences" class="view-panel" data-panel="experiences"
+                    data-include="sections/experiences.html"></div>
+
+                <!-- TALKS VIEW -->
+                <div id="view-talks" class="view-panel" data-panel="talks" data-include="sections/talks.html"></div>
+
+                <!-- NEWS ARCHIVE VIEW -->
+                <div id="view-news" class="view-panel" data-panel="news" data-include="sections/news.html"></div>
             </div>
-        </section>
 
-        <p id="fn1">
-            <sup>1</sup> Synthetic Ascension represents the ultimate technological evolution path where organic
-            consciousness is transferred to advanced mechanical bodies, transcending biological limitations and opening
-            new frontiers of existence and exploration.
-        </p>
-
-        <footer>
-            <p>© <span id="y"></span> Rui (Yanson) Cai.</p>
-        </footer>
-    </main>
+            <footer class="site-footer">
+                &copy; <span id="year"></span> Rui (Yanson) Cai.
+            </footer>
+        </main>
+    </div>
 
     <script>
-        async function loadIncludes() {
-            const nodes = document.querySelectorAll("[data-include]");
-            for (const el of nodes) {
-                const url = el.getAttribute("data-include");
+        (function () {
+            const VALID_ROUTES = ["home", "publications", "experiences", "talks", "news"];
+            const HOME_NEWS_COUNT = 5;
+
+            function getRouteFromHash() {
+                const raw = window.location.hash.replace(/^#/, "").trim().toLowerCase();
+                if (raw === "pubs") return "publications";
+                return VALID_ROUTES.includes(raw) ? raw : "home";
+            }
+
+            function showRoute(route, pushHash) {
+                if (!VALID_ROUTES.includes(route)) route = "home";
+
+                document.querySelectorAll(".view-panel").forEach((panel) => {
+                    panel.classList.toggle("active", panel.dataset.panel === route);
+                });
+
+                document.querySelectorAll(".side-nav a[data-route]").forEach((link) => {
+                    const isActive = link.dataset.route === route;
+                    link.classList.toggle("active", isActive);
+                    if (isActive) {
+                        link.setAttribute("aria-current", "page");
+                    } else {
+                        link.removeAttribute("aria-current");
+                    }
+                });
+
+                if (pushHash) {
+                    const targetHash = route === "home" ? "#home" : "#" + route;
+                    if (window.location.hash !== targetHash) {
+                        history.pushState(null, "", targetHash);
+                    }
+                }
+
+                window.scrollTo({ top: 0, behavior: "instant" });
+            }
+
+            // Intercept clicks on internal route links
+            document.addEventListener("click", (e) => {
+                const link = e.target.closest("a[data-route]");
+                if (!link) return;
+                e.preventDefault();
+                showRoute(link.dataset.route, true);
+            });
+
+            window.addEventListener("hashchange", () => {
+                showRoute(getRouteFromHash(), false);
+            });
+
+            // Load section partials and populate Home's Latest News
+            async function loadSections() {
+                const panels = document.querySelectorAll("[data-include]");
+                await Promise.all(
+                    Array.from(panels).map(async (el) => {
+                        const url = el.getAttribute("data-include");
+                        try {
+                            const res = await fetch(url, { cache: "no-store" });
+                            if (!res.ok) throw new Error(res.status + " " + res.statusText);
+                            el.innerHTML = await res.text();
+                        } catch (err) {
+                            el.innerHTML = `<p class="page-subtitle">Failed to load ${url}: ${err.message}</p>`;
+                        }
+                    })
+                );
+
+                // Populate Latest News on Home from the first N items of sections/news.html
+                const fullNewsList = document.querySelector("#view-news .news-list");
+                const homeNewsList = document.getElementById("home-latest-news");
+                if (fullNewsList && homeNewsList) {
+                    homeNewsList.innerHTML = "";
+                    Array.from(fullNewsList.children)
+                        .slice(0, HOME_NEWS_COUNT)
+                        .forEach((item) => {
+                            homeNewsList.appendChild(item.cloneNode(true));
+                        });
+                }
+            }
+
+            // Theme toggle
+            const toggleBtn = document.getElementById("theme-toggle");
+            function syncThemeButton() {
+                const isDark = document.documentElement.classList.contains("dark");
+                toggleBtn.textContent = isDark ? "Light mode" : "Dark mode";
+            }
+            toggleBtn.addEventListener("click", () => {
+                const isDark = document.documentElement.classList.toggle("dark");
+                document.documentElement.style.colorScheme = isDark ? "dark" : "light";
                 try {
-                    const res = await fetch(url, {
-                        cache: "no-store"
-                    });
-                    if (!res.ok) throw new Error(res.status + " " + res.statusText);
-                    const html = await res.text();
-                    el.innerHTML = html;
-
-                    // 如果片段没有最外层 section 的 class，需要把样式 class 补上
-                    // 举例：给 publications 区块加 .pubs 深蓝样式
-                    if (el.id === "pubs") el.classList.add("pubs");
-                } catch (e) {
-                    el.innerHTML =
-                        `<div class="card"><p style="color:#a33">Failed to load ${url}: ${e.message}</p></div>`;
-                }
-            }
-        }
-        loadIncludes().then(setupNewsToggle);
-
-        function setupNewsToggle() {
-            const list = document.querySelector('.news-list');
-            const btn = document.querySelector('.news-toggle');
-            if (!list || !btn) return;
-            const VISIBLE = 6;
-            if (list.children.length <= VISIBLE) {
-                btn.style.display = 'none';
-                return;
-            }
-            list.classList.add('collapsed');
-            btn.addEventListener('click', () => {
-                const collapsed = list.classList.toggle('collapsed');
-                btn.textContent = collapsed ? 'Show more' : 'Show less';
-                btn.setAttribute('aria-expanded', String(!collapsed));
+                    localStorage.setItem("theme", isDark ? "dark" : "light");
+                } catch (e) {}
+                syncThemeButton();
             });
-        }
+            syncThemeButton();
 
-        // （可选）锚点平滑滚动
-        document.querySelectorAll('a[href^="#"]').forEach(a => {
-            a.addEventListener("click", (e) => {
-                const id = a.getAttribute("href").slice(1);
-                const target = document.getElementById(id);
-                if (target) {
-                    e.preventDefault();
-                    target.scrollIntoView({
-                        behavior: "smooth",
-                        block: "start"
-                    });
-                    history.pushState(null, "", "#" + id);
-                }
-            });
-        });
-        document.getElementById('y').textContent = new Date().getFullYear();
+            document.getElementById("year").textContent = new Date().getFullYear();
+
+            showRoute(getRouteFromHash(), false);
+            loadSections();
+        })();
     </script>
 </body>
 
